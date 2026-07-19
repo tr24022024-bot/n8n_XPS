@@ -1,0 +1,9 @@
+﻿Token.docx
+Token.pdf
+~$*.docx
+.env
+.env.*
+*.pem
+*.key
+node_modules/
+!.env.example

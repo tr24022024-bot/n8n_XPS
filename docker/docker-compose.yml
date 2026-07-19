@@ -1,0 +1,18 @@
+version: "3.9"
+services:
+  n8n:
+    image: n8nio/n8n:latest
+    ports:
+      - "5678:5678"
+    env_file: .env
+    depends_on: [postgres,redis]
+  postgres:
+    image: postgres:16
+  redis:
+    image: redis:7
+  qdrant:
+    image: qdrant/qdrant:latest
+  ollama:
+    image: ollama/ollama:latest
+  nginx:
+    image: nginx:latest
